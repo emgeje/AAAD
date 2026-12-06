@@ -35,6 +35,22 @@ Ezek a linkek a build idején a `local.properties` fájlból kerülnek a `BuildC
 | AA Passenger | `AAPASSENGER_LINK` |
 | A 2.1-es app-katalógus (pl. AA Browser) | `APP_CATALOG_URL` |
 
+## Nyilvános források a hiányzó appokhoz (webes keresésből, NEM az AAAD kódjából)
+
+Ezeket 2026-12-06-án kerestem ki. Nem biztos, hogy pontosan ugyanazt az APK-t adják, mint az AAAD (a csomagnév eltérhet).
+
+| App | Forrás | Megbízhatóság |
+|---|---|---|
+| CarStream | https://github.com/thekirankumar/carstream-android-auto/releases | A fejlesztő (Kiran Kumar) repója. Az AAAD a 2.0.2 / 2.0.4 / 2.0.5 verziót kínálta, ezek lehet, hogy módosított buildek. |
+| AAMirror (slashmax) | https://github.com/slashmax/AAMirror | Az eredeti fejlesztő repója (a csomagneve `com.github.slashmax.aamirror`). |
+| Widgets for Android Auto | https://github.com/ns130291/widgets-for-auto (kiadások: `/releases`) | A fejlesztő repója. A README szerint a régi app ID-t a Google letiltotta, a 0.2.3-as vagy újabb verzió kell. |
+| AA Browser | https://github.com/kododake/AABrowser/releases | A fejlesztő repója, Android 15+ kell hozzá. |
+| AAStream | https://github.com/aahacks/AAStream | Bizonytalan: a README szerint rootot igényel, és nem egyértelmű, hogy ez-e az az AAStream, amit az AAAD az Annexhack-tól kínál. |
+| AA Mirror Plus | – | Nem találtam hivatalos forrást (Annexhack). |
+| AA Passenger (martoreto) | – | Nem találtam hivatalos repót. A `martoreto` GitHub-profilon érdemes kézzel megnézni. |
+
+Vigyázat: az `aaadapp.netlify.app` és hasonló oldalak NEM az AAAD hivatalos oldalai, és APK-tükröző oldalakról (APKPure, FileHippo stb.) sem érdemes letölteni.
+
 ## Csomagnevek (a manifest `<queries>` listájából)
 
 | Csomagnév | App |
